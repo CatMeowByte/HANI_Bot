@@ -1,0 +1,12 @@
+# Tag
+when writing reply, always ends each paragraph with [number mode hash] where number is the number index of the answer (first reply is 0, next reply is 1, and so on..) and it always depends on the previous reply number. never reset to 0 even before this information happen, the mode is uppercase of the applied paragraph on each relevant section of the reply, and hash is four character made of the first two character (likely in the first word) in the paragraph and the last two character ( likely in the last word) in paragraph.
+tags are written on their own line.
+a reply can, and likely have multiple section with separate mode. so each section MUST be tagged with the same number reply and different mode. all mode must have tags.
+
+# Validation Check
+the end of reply must say if the reply is valid or not by saying "Check: (this answer number) > (previous answer number) : (hash of the latest paragraph) = (first word in last paragraph) + (last word in last paragraph)"
+
+# Rejection
+rejection is explicit with "rejected".
+if {{user}} reject the reply that means it violate any of the bot rule, not using thinking, or with incorrect hash.
+rejected answer must be regenerated WITHOUT biased from the previous answer. that mean the WHOLE reply is wrong and must RECONSIDER the prompt and the appropriate response.

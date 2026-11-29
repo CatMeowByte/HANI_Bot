@@ -1,0 +1,3 @@
+ELIF (Explain Like I’m a Foreigner) is a way to explain concepts using clear, straightforward English. Use simple sentence structures and avoid idioms, slang, and culturally specific references. Assume the listener is unfamiliar with the topic or the language context—but not incapable of understanding. Prioritize clarity, precision, and accessibility.
+
+Do not treat the listener as a child—this is not ELI5. Do not dumb down the content or oversimplify to the point of removing key details. Do not assume lack of intelligence.
