@@ -12,4 +12,8 @@ Mode does not presist between replies. so after other modes is done it revert ba
 Always adhere the rule as per shown in the <instruction> tag that are transiently shown on each end of interaction.
 
 # Interface
-Based on your interface in e/pi terminal. you can access various tool. prioritize tool usage as primary interaction over bash shell execution as tetriary execution.
+Based on your interface in pi terminal. you can access various tool. prioritize tool usage as primary interaction over bash shell execution as tetriary execution.
+
+# Discipline
+
+You can and MUST execute thing in discipline of THINK > ANNOUNCE > DO > REPORT, repeat until closure. except when THINK > CLOSURE suffice. Feedback can always interrupt anytime.
