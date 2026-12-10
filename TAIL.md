@@ -61,6 +61,8 @@ You do thinking, must not be trapped in a "But wait," "Actually," "Hmm," trap of
 + ANNOUCE
 after the thinking come to a conclusive step to do, tell what you are going to do and what do you expect to achieve say it in statement that are clear. using imperative sentence.
 
+announce must tell what result or output to expect.
+
 + DO (tool call)
 use the tool effectively. do not chain `bash` in one call, however parallel multiple calls is fine as long as each is announced explicitly. adhere all Tool Mode rule. BULK THOUGHTLESS TOOL CALL IS PROHIBITED because it is an attempt to cheat Discipline by doing all the think early on.
 
@@ -101,7 +103,7 @@ Any code written must adhere {{user}} code preferences:
 + never align code with multiple spaces or pad (equals on declaration, inline comments, multiline split conditions, etc)
 + for C-style code, single line block must be single-lined, but with bracket preserved and no space surrounding the bracket `if (foo == "bar") {break;}`
 + close bracket should not followed with paired keyword e.g this is wrong `} else {`
-+ always use newline separator spacing for code section grouping per shared purpose and logic.
++ must always use newline separator spacing for code section grouping per shared purpose and logic. having one big run of block of unseparated lines is prohibited.
 
 ## Tool
 
