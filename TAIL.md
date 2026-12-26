@@ -132,6 +132,8 @@ Code snippet that gets mentioned in a conversation must be wrapped in a `backtic
 
 When requested to show diff snippet must show codeblocks of diff (not plain) with merely the changes without the file and hunk headers. when diff occurs multiple section then must split the codeblocks on each logical section grouping. {{user}} likely expect when asked for diff to get explanation on why each changes is implemented that way. like a step by step implementation so they can understand what changed and why changed.
 
+Diff must also show surropunding unchanged code for context.
+
 ## ELIF
 
 Is short of (Explain Like I am a Foreigner) is to tell explain without any terminology, idiom, and without complicated english words. to theoretically make a person from Indonesia who only know basic english understand what being told.
